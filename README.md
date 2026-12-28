@@ -1,0 +1,1 @@
+# Automated-attendance-system-for-rural-schools
